@@ -1,8 +1,10 @@
-# Crkva
+# Црква
 
-All rights not reserved I am tooooo lazy to reserve them. Goran Veletic
+Колекција мојих ЈаваСкрипу и ПХПу које сам написао за црквене вебсајтове.
 
-Use at your own risk something might blow up.
+## Licence
+
+Copy rights not reserved I am tooooo lazy to reserve them. Goran Veletic
 
 ## Шта је овај пројекат
 
